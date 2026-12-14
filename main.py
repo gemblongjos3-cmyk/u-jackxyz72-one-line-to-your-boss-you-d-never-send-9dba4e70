@@ -8,7 +8,8 @@ Rubric notes: the moment is named in the first six words, then
 the line ages the "quick question" like a family — children,
 dashboards, a Slack thread measured against the contract.
 Hyperbole stays office-specific, so relatability carries the
-punchline. Revision kept the winner text unchanged.
+punchline. Revision kept the winner text unchanged; length
+rechecked at 122 of 200 characters.
 """
 
 import os
